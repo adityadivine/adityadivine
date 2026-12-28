@@ -17,8 +17,6 @@
 
 <br/><br/>
 
-Software Engineer at Commonwealth Bank · Risk & Finance Technology
-
 I don't drink coffee. My questionable decisions are entirely organic.
 
 <br/><br/>
