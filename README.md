@@ -77,8 +77,6 @@
 
 <sub>The README is finished. The projects are not.</sub>
 
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=adityadivine&amp;label=Visitors&amp;color=535353&amp;style=flat-square"/>
 
 <img src="./assets/footer.svg" width="100%"/>
