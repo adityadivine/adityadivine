@@ -1,8 +1,7 @@
 <div align="center">
 <img src="./assets/header.svg" width="100%" alt="Aditya Raj | Dino endless runner"/>
 
-[LinkedIn](https://www.linkedin.com/in/adityadivine) · [GitHub followers](https://github.com/adityadivine?tab=followers)
-
+[LinkedIn](https://www.linkedin.com/in/adityadivine) 
 I make computers do things they were perfectly happy not doing.
 
 <img src="./assets/divider.svg" width="100%"/>
