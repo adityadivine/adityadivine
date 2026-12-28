@@ -4,8 +4,6 @@
 
 <a href="https://www.linkedin.com/in/adityadivine">LinkedIn</a>
 
-<p>I make computers do things they were perfectly happy not doing.</p>
-
 <img src="./assets/divider.svg" width="100%"/>
 
 ### The toolbox
