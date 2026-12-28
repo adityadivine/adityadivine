@@ -1,22 +1,9 @@
-
 <div align="center">
+<img src="./assets/header.svg" width="100%" alt="Aditya Raj | Dino endless runner"/>
 
-<img src="./assets/header.svg" width="100%" alt="Aditya Raj | Animated mountain landscape"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/adityadivine">
-  <img src="https://img.shields.io/badge/LinkedIn-294F40?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
-</a>
-<a href="https://github.com/adityadivine?tab=followers">
-  <img src="https://img.shields.io/github/followers/adityadivine?style=for-the-badge&logo=github&labelColor=193F33&color=49766B"/>
-</a>
-
-<br/><br/>
+[LinkedIn](https://www.linkedin.com/in/adityadivine) · [GitHub followers](https://github.com/adityadivine?tab=followers)
 
 I make computers do things they were perfectly happy not doing.
-
-<br/><br/>
 
 <img src="./assets/divider.svg" width="100%"/>
 
@@ -24,35 +11,21 @@ I make computers do things they were perfectly happy not doing.
 
 <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nextjs,nodejs,express&theme=dark&perline=8"/>
 
-<br/>
-
 <img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,aws,docker,linux,git,githubactions&theme=dark&perline=8"/>
 
-<br/><br/>
-
 <sub>Currently exploring distributed systems, cloud architecture and applied AI.</sub>
-
-<br/><br/>
 
 <img src="./assets/divider.svg" width="100%"/>
 
 ### GitHub activity
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityadivine&show_icons=true&hide_border=true&bg_color=10282F&title_color=B8D8BA&icon_color=D5A451&text_color=D1DFD8&rank_icon=github&include_all_commits=true&border_radius=12"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;theme=github_dark&amp;bg_color=00000000&amp;hide_border=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;bg_color=00000000&amp;hide_border=true"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=adityadivine&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=00000000"/><img width="49%" src="https://streak-stats.demolab.com?user=adityadivine&amp;hide_border=true&amp;background=00000000"/></picture>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=adityadivine&hide_border=true&background=10282F&stroke=294F40&ring=91AD68&fire=D5A451&currStreakNum=F3F1D7&sideNums=F3F1D7&currStreakLabel=B8D8BA&sideLabels=D1DFD8&dates=91AD9C&border_radius=12"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adityadivine&amp;theme=github-compact&amp;bg_color=00000000&amp;area=false&amp;hide_border=true"/>
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adityadivine&bg_color=10282F&color=B8D8BA&line=91AD68&point=D5A451&area=true&area_color=355E4B&hide_border=true&radius=12&custom_title=Contribution%20Activity"/>
-
-<br/><br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityadivine&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityadivine&theme=github_dark&utcOffset=5.5"/>
-
-<br/><br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityadivine&amp;theme=transparent"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adityadivine&amp;theme=transparent&amp;utcOffset=5.5"/>
 
 <img src="./assets/divider.svg" width="100%"/>
 
@@ -60,32 +33,19 @@ I make computers do things they were perfectly happy not doing.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake.svg" alt="Animated contribution calendar"/>
 </picture>
 
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg"/>
   <img width="100%" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution landscape"/>
 </picture>
 
-<br/><br/>
-
 <img src="./assets/divider.svg" width="100%"/>
-
-<br/>
 
 <sub>The README is finished. The projects are not.</sub>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=adityadivine&label=Visitors&color=49766B&style=flat-square"/>
-
-<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=adityadivine&amp;label=Visitors&amp;color=535353&amp;style=flat-square"/>
 
 <img src="./assets/footer.svg" width="100%"/>
-
 </div>
