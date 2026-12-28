@@ -1,26 +1,35 @@
 <div align="center">
-<img src="./assets/header.svg" width="100%" alt="Aditya Raj | Dino endless runner"/>
 
-[LinkedIn](https://www.linkedin.com/in/adityadivine) 
+<img src="./assets/header.svg" width="100%" alt="Aditya Raj | Corporate Survival"/>
 
-I make computers do things they were perfectly happy not doing.
+<a href="https://www.linkedin.com/in/adityadivine">LinkedIn</a>
+
+<p>I make computers do things they were perfectly happy not doing.</p>
 
 <img src="./assets/divider.svg" width="100%"/>
 
 ### The toolbox
 
-<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nextjs,nodejs,express&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,css,react,nextjs&theme=dark&perline=8"/>
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,aws,docker,linux,git,githubactions&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=tailwind,vite,nodejs,express,fastapi,postgres,mongodb,mysql&theme=dark&perline=8"/>
 
-<sub>Currently exploring distributed systems, cloud architecture and applied AI.</sub>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,git,github,githubactions,postman&theme=dark&perline=8"/>
+
+<sub>Currently exploring distributed systems, cloud architecture, RAG and agentic AI.</sub>
 
 <img src="./assets/divider.svg" width="100%"/>
 
 ### GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;theme=github_dark&amp;bg_color=00000000&amp;hide_border=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;bg_color=00000000&amp;hide_border=true"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=adityadivine&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=00000000"/><img width="49%" src="https://streak-stats.demolab.com?user=adityadivine&amp;hide_border=true&amp;background=00000000"/></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;theme=github_dark&amp;bg_color=00000000&amp;hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;bg_color=00000000&amp;hide_border=true"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=adityadivine&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=00000000"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=adityadivine&amp;hide_border=true&amp;background=00000000"/>
+</picture>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adityadivine&amp;theme=github-compact&amp;bg_color=00000000&amp;area=false&amp;hide_border=true"/>
 
@@ -45,7 +54,10 @@ I make computers do things they were perfectly happy not doing.
 
 <sub>The README is finished. The projects are not.</sub>
 
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=adityadivine&amp;label=Visitors&amp;color=535353&amp;style=flat-square"/>
 
 <img src="./assets/footer.svg" width="100%"/>
+
 </div>
