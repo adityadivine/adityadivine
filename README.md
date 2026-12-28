@@ -23,12 +23,8 @@
 ### GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;theme=github_dark&amp;bg_color=00000000&amp;hide_border=true"/>
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=adityadivine&amp;show_icons=true&amp;bg_color=00000000&amp;hide_border=true"/>
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=adityadivine&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=00000000"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=adityadivine&amp;hide_border=true&amp;background=00000000"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=adityadivine&amp;hide_border=true&amp;background=00000000"/>
 </picture>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adityadivine&amp;theme=github-compact&amp;bg_color=00000000&amp;area=false&amp;hide_border=true"/>
