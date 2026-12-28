@@ -10,11 +10,38 @@
 
 ### The toolbox
 
-<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,css,react,nextjs&theme=dark&perline=8"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" title="C++" alt="C++"/>
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" title="Python" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5"/>
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS3" alt="CSS3"/>
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React"/>
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=tailwind,vite,nodejs,express,fastapi,postgres,mongodb,mysql&theme=dark&perline=8"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" title="Tailwind CSS" alt="Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite"/>
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js"/>
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express.js" alt="Express.js"/>
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" title="FastAPI" alt="FastAPI"/>
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" title="MongoDB" alt="MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="MySQL" alt="MySQL"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,git,github,githubactions,postman&theme=dark&perline=8"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" title="Amazon Web Services (AWS)" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker"/>
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux"/>
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" title="Bash" alt="Bash"/>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" title="GitHub Actions" alt="GitHub Actions"/>
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman"/>
+</p>
 
 <sub>Currently exploring distributed systems, cloud architecture, RAG and agentic AI.</sub>
 
