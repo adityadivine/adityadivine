@@ -1,21 +1,20 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Aditya Raj — Animated mountain landscape"/>
+<img src="./assets/header.svg" width="100%" alt="Aditya Raj | Animated mountain landscape"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/adityadivine">
   <img src="https://img.shields.io/badge/LinkedIn-294F40?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a>
-<a href="https://leetcode.com/u/adityadivinepc">
-  <img src="https://img.shields.io/badge/LeetCode-294F40?style=for-the-badge&logo=leetcode&logoColor=FFFFFF"/>
-</a>
 <a href="https://github.com/adityadivine?tab=followers">
   <img src="https://img.shields.io/github/followers/adityadivine?style=for-the-badge&logo=github&labelColor=193F33&color=49766B"/>
 </a>
 
 <br/><br/>
+
+Software Engineer at Commonwealth Bank · Risk & Finance Technology
 
 I don't drink coffee. My questionable decisions are entirely organic.
 
@@ -63,32 +62,17 @@ I don't drink coffee. My questionable decisions are entirely organic.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/adityadivine/adityadivine/output/github-snake.svg" alt="Animated contribution calendar"/>
 </picture>
 
-<br/>
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg"/>
   <img width="100%" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution landscape"/>
 </picture>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-### LeetCode
-
-<sub>Occasionally humbled by an array.</sub>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/adityadivinepc">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/adityadivinepc?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12"/>
-    <img width="75%" src="https://leetcard.jacoblin.cool/adityadivinepc?theme=light&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12"/>
-  </picture>
-</a>
 
 <br/><br/>
 
